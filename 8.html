@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ErgoSupply | Premium Lumbar Cushions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --text-main: #0f172a; --text-muted: #64748b; --bg-white: #ffffff; --bg-gray: #f8fafc; --border-color: #e2e8f0; }
+        * { box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; color: var(--text-main); line-height: 1.7; background: var(--bg-white); -webkit-font-smoothing: antialiased; }
+        a { text-decoration: none; color: inherit; }
+        h1, h2, h3 { margin-top: 0; font-weight: 800; letter-spacing: -0.02em; }
+        
+        header { padding: 1.5rem 5%; display: flex; justify-content: space-between; align-items: center; background: var(--bg-white); border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.25rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+        nav { display: flex; gap: 3rem; }
+        nav a { font-size: 0.9rem; font-weight: 600; color: var(--text-muted); transition: color 0.3s; text-transform: uppercase; letter-spacing: 0.5px; }
+        nav a:hover { color: var(--text-main); }
+        
+        section { padding: 8rem 5%; }
+        .section-title { font-size: 2.5rem; margin-bottom: 1rem; }
+        .section-subtitle { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 4rem; font-weight: 300; max-width: 600px; }
+        
+        /* Hero 区域加入了暗色半透明遮罩和真实办公环境背景图 */
+        .hero { 
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover; 
+            color: var(--bg-white); 
+            text-align: center; 
+            padding: 12rem 5%; 
+        }
+        .hero h1 { font-size: 4rem; margin-bottom: 1.5rem; line-height: 1.1; }
+        .hero p { font-size: 1.25rem; color: #e2e8f0; font-weight: 300; max-width: 700px; margin: 0 auto 3rem; }
+        .btn-primary { background: var(--bg-white); color: var(--text-main); padding: 1rem 2.5rem; font-size: 0.9rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; border-radius: 2px; transition: background 0.3s, transform 0.3s; display: inline-block; }
+        .btn-primary:hover { background: #e2e8f0; transform: translateY(-2px); }
+
+
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+        .about-text h3 { font-size: 2rem; margin-bottom: 1.5rem; }
+        .about-text p { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+        .stats { display: flex; gap: 3rem; margin-top: 3rem; border-top: 1px solid var(--border-color); padding-top: 2rem; }
+        .stat-item h4 { font-size: 2rem; margin: 0; }
+        .stat-item span { font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+
+
+        .products { background: var(--bg-gray); }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; }
+        .product-card { background: var(--bg-white); padding: 2rem; transition: transform 0.4s ease, box-shadow 0.4s ease; border: 1px solid transparent; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.04); border-color: var(--border-color); }
+        .product-card img { width: 100%; height: 200px; object-fit: cover; margin-bottom: 1.5rem; border-radius: 4px; }
+        .product-card h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+        .product-card p { color: var(--text-muted); font-size: 1rem; }
+        .product-link { margin-top: 2rem; display: inline-block; font-size: 0.9rem; font-weight: 600; border-bottom: 1px solid var(--text-main); padding-bottom: 2px; }
+
+
+        .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; }
+        .contact-info h2 { font-size: 2.5rem; margin-bottom: 2rem; }
+        .contact-info p { color: var(--text-muted); font-size: 1.1rem; margin-bottom: 1rem; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 1.2rem; background: var(--bg-gray); border: 1px solid transparent; margin-bottom: 1.5rem; font-family: inherit; font-size: 1rem; outline: none; transition: all 0.3s; }
+        .contact-form input:focus, .contact-form textarea:focus { background: var(--bg-white); border-color: var(--text-main); }
+        .contact-form textarea { height: 150px; resize: vertical; }
+        .btn-submit { background: var(--text-main); color: var(--bg-white); border: none; padding: 1.2rem 3rem; font-size: 0.9rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: background 0.3s; }
+        .btn-submit:hover { background: #334155; }
+        footer { padding: 3rem 5%; text-align: center; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <div class="logo">ErgoSupply</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <h1>Engineered for Comfort.<br>Built for Global Trade.</h1>
+        <p>Premium OEM/ODM manufacturing of ergonomic memory foam solutions. Delivering unparalleled quality to distributors and e-commerce leaders worldwide.</p>
+        <a href="#contact" class="btn-primary">Partner With Us</a>
+    </section>
+
+
+    <section id="about">
+        <div class="about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Advanced Manufacturing Facility" style="width: 100%; height: 500px; object-fit: cover; border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            </div>
+            <div class="about-text">
+                <h3>Redefining Ergonomic Manufacturing</h3>
+                <p>We do not just produce cushions; we engineer solutions. By strictly controlling raw material density and utilizing advanced 3D mesh fabrics, our products excel in both temperate and high-humidity climates.</p>
+                <p>From custom branding to optimized global logistics, we provide an end-to-end supply chain designed for your business growth.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h4>50+</h4>
+                        <span>Global Partners</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4>100%</h4>
+                        <span>Quality Inspected</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4>50</h4>
+                        <span>Pieces Low MOQ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="products" class="products">
+        <h2 class="section-title">Our Solutions</h2>
+        <p class="section-subtitle">Precision-engineered lumbar support designed for intensive daily use across various environments.</p>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Office Chair Lumbar Support">
+                <h3>Office Pro Series</h3>
+                <p>Featuring maximum breathability with deep-contour 3D mesh. Engineered for 8+ hours of continuous seating without heat build-up.</p>
+                <a href="#contact" class="product-link">Request Specs ➔</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Car Seat Cushion">
+                <h3>Automotive Series</h3>
+                <p>Vibration-absorbing slow-rebound memory foam with secure, adjustable dual straps. Built for the modern driver.</p>
+                <a href="#contact" class="product-link">Request Specs ➔</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom Memory Foam">
+                <h3>Custom / OEM</h3>
+                <p>Tailor foam density, fabric technology, and branding. Create a proprietary product line that stands out in your local market.</p>
+                <a href="#contact" class="product-link">Start Customizing ➔</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <div class="contact-info">
+            <h2>Ready to scale<br>your supply chain?</h2>
+            <p>Connect with our B2B specialists today for samples, catalog access, or a custom OEM quote.</p>
+            <br><br>
+            <p><strong>Email</strong><br>sales@ergosupply.com</p>
+            <p><strong>Direct Line / WhatsApp / Zalo</strong><br>+86 123 4567 8900</p>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Company Name" required>
+            <input type="email" placeholder="Business Email" required>
+            <textarea placeholder="Tell us about your project, target market, or order volume..." required></textarea>
+            <button type="submit" class="btn-submit">Submit Inquiry</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 ErgoSupply Manufacturing. Built for Global Business.</p>
+    </footer>
+
+
+</body>
+</html>
