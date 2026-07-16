@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NA'ABBA PETS GLOBAL VENTURES LTD | Pet Products Wholesale Supplier</title>
+    <meta name="description" content="NA'ABBA PETS GLOBAL VENTURES LTD professional wholesale supplier of pet toys, pet beds, pet accessories, pet feeding supplies, cat furniture, travel crates. Welcome global importers & distributors for bulk order inquiry.">
+    <meta name="keywords" content="pet products wholesale,pet toys,pet beds,cat tree,pet carrier,cat litter box,pet supply manufacturer,NA'ABBA PETS">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
+        :root{--main:#246394;--dark:#222;--light:#f7f9fc;--orange:#e67e22}
+        body{color:#333;line-height:1.6;background:#fff;}
+        .container{max-width:1200px;margin:0 auto;padding:0 15px;}
+
+        /* Header */
+        header{background:#fff;box-shadow:0 2px 6px #00000015;position:sticky;top:0;z-index:99}
+        .header-wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 0;}
+        .logo{font-size:20px;font-weight:bold;color:var(--main);text-decoration:none;}
+        nav ul{display:flex;gap:28px;list-style:none}
+        nav a{text-decoration:none;color:#333;font-weight:500;transition:0.3s}
+        nav a:hover{color:var(--main)}
+        .mobile-menu-btn{display:none;border:none;background:none;font-size:26px;cursor:pointer}
+
+        /* Banner 全新AI横幅图 */
+        .banner{background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url('https://r2.fivemanage.com/pub/3x8w2d4zr8n7.jpg') center/cover no-repeat;color:white;padding:120px 0;text-align:center}
+        .banner h1{font-size:42px;margin-bottom:16px}
+        .banner p{font-size:18px;margin-bottom:30px;max-width:700px;margin-left:auto;margin-right:auto}
+        .btn{display:inline-block;padding:14px 32px;background:var(--orange);color:white;text-decoration:none;border-radius:4px;font-weight:bold;transition:0.3s}
+        .btn:hover{opacity:0.85}
+        .btn-outline{background:transparent;border:2px solid white;margin-left:12px}
+        .btn-outline:hover{background:white;color:var(--main)}
+
+        /* Section Common */
+        section{padding:70px 0}
+        .sec-title{text-align:center;margin-bottom:50px}
+        .sec-title h2{font-size:32px;color:var(--dark);margin-bottom:10px}
+        .sec-title span{display:block;width:70px;height:3px;background:var(--main);margin:12px auto}
+
+        /* Product Section */
+        .products-bg{background:var(--light)}
+        .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+        .product-card{background:white;border-radius:6px;overflow:hidden;box-shadow:0 3px 8px #00000010}
+        .product-card img{width:100%;height:220px;object-fit:cover;background:#eee;}
+        .product-info{padding:16px}
+        .product-info h3{font-size:16px;margin-bottom:6px}
+        .product-info p{color:#666;font-size:14px}
+
+        /* About Us */
+        .about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+        .about-img img{width:100%;height:380px;object-fit:cover;border-radius:6px;background:#eee;}
+
+        /* Inquiry Form */
+        .inquiry-bg{background:var(--light)}
+        .form-wrap{max-width:700px;margin:0 auto;background:white;padding:35px;border-radius:8px;box-shadow:0 4px 12px #00000008}
+        .form-row{margin-bottom:18px}
+        input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:4px;font-size:15px}
+        textarea{min-height:130px;resize:vertical}
+        .submit-btn{border:none;background:var(--main);color:white;cursor:pointer;font-weight:bold}
+        .submit-btn:hover{background:#1c4f77}
+
+        /* Footer */
+        footer{background:#1a2530;color:#ccc;padding:50px 0 20px}
+        .footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-bottom:35px}
+        .copyright{text-align:center;padding-top:20px;border-top:#333 solid 1px;font-size:14px}
+
+        /* WhatsApp Float Button */
+        .whatsapp-float{
+            position:fixed;
+            right:25px;
+            bottom:25px;
+            width:60px;
+            height:60px;
+            background:#25D366;
+            border-radius:50%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:30px;
+            color:white;
+            text-decoration:none;
+            box-shadow:0 4px 12px rgba(0,0,0,0.25);
+            z-index:999;
+        }
+        .whatsapp-float:hover{transform:scale(1.08)}
+
+        /* Cookie Banner */
+        .cookie-banner{
+            position:fixed;
+            bottom:0;
+            left:0;
+            width:100%;
+            background:#1a2530;
+            color:#ccc;
+            padding:18px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+            gap:12px;
+            z-index:998;
+            display:none;
+        }
+        .cookie-banner.show{display:flex;}
+        .cookie-buttons{display:flex;gap:10px}
+        .cookie-btn{padding:10px 20px;border:none;border-radius:4px;cursor:pointer;font-weight:bold}
+        .cookie-btn.accept{background:var(--orange);color:white}
+        .cookie-btn.decline{background:#444;color:white}
+
+        /* Mobile Responsive */
+        @media(max-width:992px){
+            .product-grid{grid-template-columns:repeat(2,1fr)}
+            .about-wrap{grid-template-columns:1fr}
+        }
+        @media(max-width:768px){
+            nav{display:none}
+            .mobile-menu-btn{display:block}
+            .banner h1{font-size:28px}
+            .footer-grid{grid-template-columns:1fr}
+            .cookie-banner{flex-direction:column;text-align:center}
+        }
+        @media(max-width:576px){
+            .product-grid{grid-template-columns:1fr}
+            .btn{display:block;margin-bottom:12px}
+            .btn-outline{margin-left:0}
+        }
+    </style>
+</head>
+<body>
+<a href="https://wa.me/234XXXXXXXXXX" target="_blank" class="whatsapp-float">💬</a>
+
+<!-- Cookie Banner -->
+<div class="cookie-banner" id="cookieBanner">
+    <p>We use cookies to improve your browsing experience and for marketing analytics. By continuing, you agree to our use of cookies.</p>
+    <div class="cookie-buttons">
+        <button class="cookie-btn accept" id="acceptCookies">Accept</button>
+        <button class="cookie-btn decline" id="declineCookies">Decline</button>
+    </div>
+</div>
+
+<header>
+    <div class="container header-wrap">
+        <a href="#" class="logo">NA'ABBA PETS GLOBAL VENTURES LTD</a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#inquiry">Inquiry</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-menu-btn">☰</button>
+    </div>
+</header>
+
+<section class="banner" id="home">
+    <div class="container">
+        <h1>NA'ABBA PETS GLOBAL VENTURES LTD</h1>
+        <p>Reliable Wholesale Supplier of Premium Pet Supplies | Bulk Orders for Global Distributors, Pet Shops & Importers</p>
+        <a href="#inquiry" class="btn">Send Wholesale Inquiry</a>
+        <a href="#catalog" class="btn btn-outline">Download Catalog</a>
+    </div>
+</section>
+
+<section class="products-bg" id="products">
+    <div class="container">
+        <div class="sec-title">
+            <h2>Our Pet Product Range</h2>
+            <span></span>
+            <p>We supply full series pet goods for B2B bulk wholesale</p>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-toy1.jpg" alt="Pet Chew Toys">
+                <div class="product-info">
+                    <h3>Durable Pet Chew Toys</h3>
+                    <p>Dog rubber toys, rope toys, interactive toys</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-bed1.jpg" alt="Pet Beds">
+                <div class="product-info">
+                    <h3>Soft Pet Beds & Mats</h3>
+                    <p>Warm dog beds, cat nest, removable cushion beds</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-bowl.jpg" alt="Pet Bowls Feeders">
+                <div class="product-info">
+                    <h3>Pet Bowls & Feeders</h3>
+                    <p>Stainless steel bowls, slow feeders, water bottles</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-harness.jpg" alt="Collars Leashes">
+                <div class="product-info">
+                    <h3>Collars & Leashes</h3>
+                    <p>Nylon collars, traction ropes, harness sets</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-groom.jpg" alt="Grooming Tools">
+                <div class="product-info">
+                    <h3>Pet Grooming Tools</h3>
+                    <p>Pet comb, nail clipper, bathing supplies</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-cat-supplies.jpg" alt="Cat Supplies">
+                <div class="product-info">
+                    <h3>Cat Supplies Series</h3>
+                    <p>Cat litter box, cat scratch board, cat tunnel</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-clothes.jpg" alt="Pet Clothes">
+                <div class="product-info">
+                    <h3>Pet Clothes & Outfits</h3>
+                    <p>Seasonal puppy & kitten apparel</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-carrier.jpg" alt="Pet Carrier">
+                <div class="product-info">
+                    <h3>Pet Carrier Bags</h3>
+                    <p>Portable travel backpack, outdoor carry cage</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-cat-tree.jpg" alt="Cat Tree">
+                <div class="product-info">
+                    <h3>Multi-Level Cat Tree</h3>
+                    <p>Cat tower, scratching post, cat condo furniture</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-litter-box.jpg" alt="Cat Litter Box">
+                <div class="product-info">
+                    <h3>Enclosed Cat Litter Box</h3>
+                    <p>Odor control cat toilet, splash proof litter tray</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-crate.jpg" alt="Airline Crate">
+                <div class="product-info">
+                    <h3>Airline Approved Pet Crate</h3>
+                    <p>Plastic travel kennel for dog & cat transport</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-water-fountain.jpg" alt="Water Fountain">
+                <div class="product-info">
+                    <h3>Pet Automatic Water Fountain</h3>
+                    <p>Circulating drinking fountain for cats & dogs</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-tent.jpg" alt="Pet Tent">
+                <div class="product-info">
+                    <h3>Foldable Pet Outdoor Tent</h3>
+                    <p>Portable playpen, camping pet house</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-cat-toy.jpg" alt="Catnip Toys">
+                <div class="product-info">
+                    <h3>Catnip Toys & Interactive Ball</h3>
+                    <p>Cat teaser, plush cat toy, training accessories</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-pet-clean.jpg" alt="Cleaning Series">
+                <div class="product-info">
+                    <h3>Pet Sanitary Cleaning Series</h3>
+                    <p>Poop bags, pet wipes, stain removal supplies</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://r2.fivemanage.com/pub/img-training-pad.jpg" alt="Puppy Pads">
+                <div class="product-info">
+                    <h3>Disposable Puppy Training Pads</h3>
+                    <p>Absorbent dog pee pads, housebreaking mat</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="sec-title">
+            <h2>About NA'ABBA PETS GLOBAL VENTURES LTD</h2>
+            <span></span>
+        </div>
+        <div class="about-wrap">
+            <div class="about-img">
+                <img src="https://r2.fivemanage.com/pub/img-pet-warehouse.jpg" alt="Pet Products Trading Company">
+            </div>
+            <div class="about-text">
+                <h3>Your Trusted B2B Pet Goods Partner</h3>
+                <p style="margin:16px 0; color:#555;">
+                    NA'ABBA PETS GLOBAL VENTURES LTD specializes in exporting a full range of pet accessories for worldwide business buyers. We focus on B2B wholesale, supporting OEM & customized packaging for importers, pet store chains and distribution companies.
+                </p>
+                <p style="margin-bottom:16px; color:#555;">
+                    We strictly control product quality, offer competitive factory-direct prices, flexible MOQ and stable shipment schedule. Whether you need mixed container goods or single item bulk purchase, we can meet your demands.
+                </p>
+                <ul style="padding-left:20px;color:#444">
+                    <li>B2B Wholesale Only</li>
+                    <li>Accept OEM & Private Label</li>
+                    <li>Complete Pet Product One-Stop Supply</li>
+                    <li>Professional Export Service</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="catalog" class="products-bg">
+    <div class="container">
+        <div class="sec-title">
+            <h2>Product Catalog</h2>
+            <span></span>
+            <p>Download our latest product catalogue to view full specifications and wholesale options</p>
+        </div>
+        <div style="text-align:center;">
+            <a href="#" class="btn">Download PDF Catalog</a>
+            <p style="margin-top:12px;color:#666;">PDF will be available once you upload your catalogue file.</p>
+        </div>
+    </div>
+</section>
+
+<section class="inquiry-bg" id="inquiry">
+    <div class="container">
+        <div class="sec-title">
+            <h2>Send Wholesale Inquiry</h2>
+            <span></span>
+            <p>Please fill the form, our sales team will reply within 24 working hours</p>
+        </div>
+        <form action="https://formspree.io/f/你的表单ID" method="POST" class="form-wrap">
+            <div class="form-row">
+                <input type="text" name="name" placeholder="Your Full Name *" required>
+            </div>
+            <div class="form-row">
+                <input type="text" name="company" placeholder="Company Name *" required>
+            </div>
+            <div class="form-row">
+                <input type="email" name="email" placeholder="Email Address *" required>
+            </div>
+            <div class="form-row">
+                <input type="text" name="phone" placeholder="WhatsApp / Phone Number">
+            </div>
+            <div class="form-row">
+                <textarea name="message" placeholder="Please write your requirement: interested items, target quantity, destination port, custom label demand etc."></textarea>
+            </div>
+            <div class="form-row">
+                <input class="submit-btn" type="submit" value="SUBMIT INQUIRY">
+            </div>
+        </form>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <div class="sec-title">
+            <h2>Contact Us</h2>
+            <span></span>
+        </div>
+        <div style="text-align:center;font-size:17px;">
+            <h3>NA'ABBA PETS GLOBAL VENTURES LTD</h3>
+            <p style="margin:10px 0;">Email: sales@naabbapets.com</p>
+            <p>Business: Wholesale Pet Supplies Export | OEM Service Available</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3 style="margin-bottom:15px;color:white;">NA'ABBA PETS</h3>
+                <p>Professional B2B pet products exporter, supplying all kinds of dog & cat accessories to global traders.</p>
+            </div>
+            <div>
+                <h3 style="margin-bottom:15px;color:white;">Quick Links</h3>
+                <p><a href="#home" style="color:#ccc;text-decoration:none;">Home</a></p>
+                <p><a href="#products" style="color:#ccc;text-decoration:none;">Products</a></p>
+                <p><a href="#inquiry" style="color:#ccc;text-decoration:none;">Get Quote</a></p>
+            </div>
+            <div>
+                <h3 style="margin-bottom:15px;color:white;">Business Hours</h3>
+                <p>Monday - Saturday</p>
+                <p>09:00 - 18:00 GMT+8</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © <span id="year"></span> NA'ABBA PETS GLOBAL VENTURES LTD. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Auto year
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(ev) {
+            ev.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if(target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+
+    // Cookie banner
+    const cookieBanner = document.getElementById('cookieBanner');
+    const acceptBtn = document.getElementById('acceptCookies');
+    const declineBtn = document.getElementById('declineCookies');
+
+    if (!localStorage.getItem('naabba_cookie_consent')) {
+        cookieBanner.classList.add('show');
+    }
+
+    acceptBtn.addEventListener('click', () => {
+        localStorage.setItem('naabba_cookie_consent', 'accepted');
+        cookieBanner.classList.remove('show');
+    });
+
+    declineBtn.addEventListener('click', () => {
+        localStorage.setItem('naabba_cookie_consent', 'declined');
+        cookieBanner.classList.remove('show');
+    });
+</script>
+</body>
+</html>
